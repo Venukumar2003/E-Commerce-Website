@@ -1,6 +1,7 @@
 
 import React from "react"
 import { kitchenData } from "../data/kitchen"
+import { Link } from "react-router-dom"
 
 
 const Kitchen = () => {

@@ -1,6 +1,7 @@
 
 import React from "react"
 import { speakerData } from "../data/speakers"
+import { Link } from "react-router-dom"
 
 
 const Speakers = () => {

@@ -1,5 +1,6 @@
 import React from "react";
 import { tvData } from "../data/tv";
+import { Link } from "react-router-dom";
 
 
 const TV = () => {

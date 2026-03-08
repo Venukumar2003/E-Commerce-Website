@@ -1,6 +1,7 @@
 
 import React from "react"
 import { computerData } from "../data/computers"
+import { Link } from "react-router-dom"
 
 
 const Computer = () => {

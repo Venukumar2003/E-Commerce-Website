@@ -1,5 +1,6 @@
 import React from "react"
 import { fridgeData } from "../data/fridge"
+import { Link } from "react-router-dom"
 
 
 const Fridge = () => {
@@ -18,7 +19,10 @@ const Fridge = () => {
                 {
                     firstFiveImages.map((item) => (
                         <div key={item.id} className="imgBox">
+                            <Link to="/fridges">
                             <img className="proImage" src={item.image} alt={item.model}></img>
+                            </Link>
+                            
 
                         </div>
                     ))
